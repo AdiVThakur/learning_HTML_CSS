@@ -1,0 +1,12 @@
+.b_shadow1{
+    box-shadow: -7px -7px 6px blue;
+}
+.b_shadow2{
+    box-shadow: 7px 7px 6px red;
+}
+.d_shadow1{
+    filter: drop-shadow(5px 6px 7px red);
+}
+.d_shadow2{
+    filter: drop-shadow(15px 16px 7px red);
+}

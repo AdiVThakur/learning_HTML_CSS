@@ -1,5 +1,19 @@
-h1{
+h1 {
     color: yellow;
     background-color: black;
     font-size: 40px;
 }
+
+h6 {
+    color: brown !important;
+    background-color: blueviolet !important;
+    font-size: 50px;
+}
+
+.abc {
+    color: blue;
+    background-color: yellow;
+    font-size: 80px;
+}
+
+
