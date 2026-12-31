@@ -1,0 +1,26 @@
+.b_prop1 {
+    width: 400px;
+    border: 50px groove red;
+    /*solid,dotted,dashed,souble,inset,outset,groove */
+}
+
+.b_prop2{
+    width: 400px;
+    /* height: 400px; */
+    border: 20px solid burlywood;
+    /* border-radius: 20px; */
+    /* border-top-left-radius: 0%;
+    border-top-right-radius: 5%;
+    border-bottom-right-radius: 0%;
+    border-bottom-left-radius: 5%; */
+    
+    border-radius: 5% 0 5% 0;
+}
+
+.b_prop3{
+    width: 400px;
+    border: 20px solid;
+    border-color: burlywood red blue gray;
+    /* border-top-color: aqua; */
+    box-shadow: 10px 20px 10px blueviolet ;
+}

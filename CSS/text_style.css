@@ -1,7 +1,6 @@
 .t_transform_uppercase{
     text-transform: uppercase;
     color: blueviolet;
-    text-shadow: 2px 3px 6px red; /* H V blour color;*/
 }
 .t_transform_capitalize{
     text-transform: capitalize;
@@ -29,4 +28,8 @@
 }
 .t_line_height{
     line-height: 30px;
+}
+
+.t_shadow{
+    text-shadow: 2px 3px 6px red; /* H V blour color;*/
 }

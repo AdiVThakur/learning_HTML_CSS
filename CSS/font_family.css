@@ -1,0 +1,15 @@
+.f_family1{
+    font-family: cursive;
+}
+.f_family2{
+    font-family: 'Courier New', Courier, monospace;
+    word-spacing: 20px;
+}
+.f_family3{
+    font-family: 'Times New Roman', Times, serif;
+}
+.f_family4{
+    font-weight: 20px;
+    font-style: italic;
+    font-size: 20px;
+}

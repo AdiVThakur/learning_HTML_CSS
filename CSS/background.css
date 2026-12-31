@@ -1,0 +1,16 @@
+.linear{
+    /* background-color: blue ; */
+    background: linear-gradient(red,green,blue);
+    /* background: linear-gradient(to right,red,green,blue); */
+    height: 200px;
+}
+
+.radial{
+    height: 400px;
+    background: radial-gradient(circle at right,red,green,blue);
+}
+.conic{
+    height: 400px;
+    /* background: conic-gradient(red,green,blue); */
+    background: conic-gradient(from 90deg,red,green,blue);
+}
