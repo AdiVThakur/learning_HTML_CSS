@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transform</title>
+    <style>
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 10px;
+        }
+        .tbox{
+            background-color: tomato;
+            border: 2px solid black;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            width: 150px;
+            height: 150px;
+            margin: 50px;
+            color: aqua;
+            transition:transform 1s ease-in;
+            /* transition:rotate 2s ease-in; */
+        }
+
+        .translate:hover{
+            transform: translate(125px,125px);
+        }
+
+        .translateX:hover{
+            /* transform: translate(125px); */
+            transform: translateX(125px);
+        }
+
+        .translateY:hover{
+            /* transform: translate(0,125px); */
+            transform: TranslateY(125px);
+        }
+
+        .rotate:hover{
+            transform: rotate(90deg);
+        }
+        .skew:hover{
+            /* transform: skew(30deg); */
+            transform: skewY(50deg);
+        }
+        .scale:hover{
+            transform: scale(2);
+        }
+        </style>
+</head>
+<body>
+    <div class="container">
+        <div class="tbox translateX">TranslateX</div>
+        <div class="tbox translateY">TranslateY</div>
+        <div class="tbox translate">Translate</div>
+        <div class="tbox rotate">Rotate</div>
+        <div class="tbox skew">Skew</div>
+        <div class="tbox scale">Scale</div>
+    </div>
+</body>
+</html>
